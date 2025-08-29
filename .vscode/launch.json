@@ -1,0 +1,1368 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "b_adj_list",
+      "request": "launch",
+      "mainClass": "b_adj_list",
+      "projectName": "DSA with java_dc419a25"
+    },
+    {
+      "type": "java",
+      "name": "a_adj_Matrix",
+      "request": "launch",
+      "mainClass": "a_adj_Matrix",
+      "projectName": "DSA with java_dc419a25"
+    },
+    {
+      "type": "java",
+      "name": "a_adj_Matrix",
+      "request": "launch",
+      "mainClass": "a_adj_Matrix",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "Graph",
+      "request": "launch",
+      "mainClass": "Graph",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "a_graph_by_adj_mat",
+      "request": "launch",
+      "mainClass": "a_graph_by_adj_mat",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "l_alzebra",
+      "request": "launch",
+      "mainClass": "l_alzebra",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "nQueens",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.nQueens",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "mazepath",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.mazepath",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "D_permutations",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.D_permutations",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "B_maze_4direc",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.B_maze_4direc",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "tree_traversal",
+      "request": "launch",
+      "mainClass": "tree_traversal",
+      "projectName": "DSA with java_5917ea6"
+    },
+    {
+      "type": "java",
+      "name": "D_permutations",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.D_permutations",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "C_rat_maze_block",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.C_rat_maze_block",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "nQueens",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.nQueens",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "B_maze_4direc",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.B_maze_4direc",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60g_post_to_infix",
+      "request": "launch",
+      "mainClass": "lec60g_post_to_infix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60f_postfix_to_prefix",
+      "request": "launch",
+      "mainClass": "lec60f_postfix_to_prefix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60e_prefix_to_postfix",
+      "request": "launch",
+      "mainClass": "lec60e_prefix_to_postfix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60d_prefix_evaluation",
+      "request": "launch",
+      "mainClass": "lec60d_prefix_evaluation",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60c_postfix_evaluate",
+      "request": "launch",
+      "mainClass": "lec60c_postfix_evaluate",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60_infix_to_postfix",
+      "request": "launch",
+      "mainClass": "lec60_infix_to_postfix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60_infix_to_prefix",
+      "request": "launch",
+      "mainClass": "lec60_infix_to_prefix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "i_bag_table",
+      "request": "launch",
+      "mainClass": "HASHING.i_bag_table",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "h_longest_consecutive",
+      "request": "launch",
+      "mainClass": "HASHING.h_longest_consecutive",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "g_hashset_basics",
+      "request": "launch",
+      "mainClass": "HASHING.g_hashset_basics",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "f_largest_subarray",
+      "request": "launch",
+      "mainClass": "HASHING.f_largest_subarray",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "mazepath",
+      "request": "launch",
+      "mainClass": "BACKTRACKING.mazepath",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60_infix",
+      "request": "launch",
+      "mainClass": "lec60_infix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec60_Infix",
+      "request": "launch",
+      "mainClass": "lec60_Infix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "D_anagram",
+      "request": "launch",
+      "mainClass": "HASHING.D_anagram",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "Infix",
+      "request": "launch",
+      "mainClass": "Infix",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "C_custom_hmp",
+      "request": "launch",
+      "mainClass": "HASHING.C_custom_hmp",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "B_most_freq_ele",
+      "request": "launch",
+      "mainClass": "HASHING.B_most_freq_ele",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "A_hashmap",
+      "request": "launch",
+      "mainClass": "HASHING.A_hashmap",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "H_Interleave_queue",
+      "request": "launch",
+      "mainClass": "QUEUE.H_Interleave_queue",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "G_rev_a_que",
+      "request": "launch",
+      "mainClass": "QUEUE.G_rev_a_que",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "b_queue",
+      "request": "launch",
+      "mainClass": "b_queue",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "a_LIST",
+      "request": "launch",
+      "mainClass": "a_LIST",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "A_arrayList",
+      "request": "launch",
+      "mainClass": "A_arrayList",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "F_Deque",
+      "request": "launch",
+      "mainClass": "QUEUE.F_Deque",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "F_Dequeue",
+      "request": "launch",
+      "mainClass": "QUEUE.F_Dequeue",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "E_Circular_queue",
+      "request": "launch",
+      "mainClass": "QUEUE.E_Circular_queue",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "D_LL_imple",
+      "request": "launch",
+      "mainClass": "QUEUE.D_LL_imple",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "C_array_imple",
+      "request": "launch",
+      "mainClass": "QUEUE.C_array_imple",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "B_display_Queue",
+      "request": "launch",
+      "mainClass": "QUEUE.B_display_Queue",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "A_basics_stl",
+      "request": "launch",
+      "mainClass": "QUEUE.A_basics_stl",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec59B_subsequeces",
+      "request": "launch",
+      "mainClass": "lec59B_subsequeces",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec59A_balance",
+      "request": "launch",
+      "mainClass": "lec59A_balance",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec58_stack_E",
+      "request": "launch",
+      "mainClass": "lec58_stack_E",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec58_stack_D",
+      "request": "launch",
+      "mainClass": "lec58_stack_D",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec58_stack_C",
+      "request": "launch",
+      "mainClass": "lec58_stack_C",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec58_stack_basics",
+      "request": "launch",
+      "mainClass": "lec58_stack_basics",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "XORLinkedList",
+      "request": "launch",
+      "mainClass": "XORLinkedList",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec57_doubly_LL",
+      "request": "launch",
+      "mainClass": "lec57_doubly_LL",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec56b_find_node_from_end",
+      "request": "launch",
+      "mainClass": "lec56b_find_node_from_end",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "Lec56aDelNode",
+      "request": "launch",
+      "mainClass": "Lec56aDelNode",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec55c_deletion",
+      "request": "launch",
+      "mainClass": "lec55c_deletion",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec55a_basic",
+      "request": "launch",
+      "mainClass": "lec55a_basic",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec52b",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec52b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec52a",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec52a",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec51d",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec51d",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec51c",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec51c",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec51b",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec51b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec51a",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec51a",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec50c",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec50c",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec50b",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec50b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec50a",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec50a",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec49c",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec49c",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec49b",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec49b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec48c",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec48c",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec48b",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec48b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec49",
+      "request": "launch",
+      "mainClass": "SEARCHING.lec49",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec48",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec48",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec47c",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec47c",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec47b",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec47b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec47a",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec47a",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec46",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec46",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec45",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec45",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec44b",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec44b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec44",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec44",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec43",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec43",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec42",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec42",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec41",
+      "request": "launch",
+      "mainClass": "SORTING_algo.lec41",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec39b",
+      "request": "launch",
+      "mainClass": "lec39b",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec39a",
+      "request": "launch",
+      "mainClass": "lec39a",
+      "projectName": "DSA with java_89a1d123"
+    },
+    {
+      "type": "java",
+      "name": "lec55b_implemetation",
+      "request": "launch",
+      "mainClass": "lec55b_implemetation",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec55b_implemetation",
+      "request": "launch",
+      "mainClass": "LINKED_LIST.lec55b_implemetation",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "e_simplify_frac",
+      "request": "launch",
+      "mainClass": "e_simplify_frac",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "c_constructor",
+      "request": "launch",
+      "mainClass": "c_constructor",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec52h_palindromicsubstrings",
+      "request": "launch",
+      "mainClass": "lec52h_palindromicsubstrings",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec52d_Interning",
+      "request": "launch",
+      "mainClass": "lec52d_Interning",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "kel_k_pati_ka_sawal",
+      "request": "launch",
+      "mainClass": "kel.kel_k_pati_ka_sawal",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "stringbasic",
+      "request": "launch",
+      "mainClass": "STRINGS.stringbasic",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec28b_ArrayList",
+      "request": "launch",
+      "mainClass": "lec28b_ArrayList",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "b_types_of_array",
+      "request": "launch",
+      "mainClass": "ARRAY.b_types_of_array",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "e_sumequalnumber",
+      "request": "launch",
+      "mainClass": "ARRAY.e_sumequalnumber",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "TestResultSearch",
+      "request": "launch",
+      "mainClass": "TestResultSearch",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "Test",
+      "request": "launch",
+      "mainClass": "Test",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec27a_PrefixSum_2D",
+      "request": "launch",
+      "mainClass": "lec27a_PrefixSum_2D",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec26b_generate_spiral",
+      "request": "launch",
+      "mainClass": "lec26b_generate_spiral",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec26a_spiral_matrix",
+      "request": "launch",
+      "mainClass": "lec26a_spiral_matrix",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec25a_transpose",
+      "request": "launch",
+      "mainClass": "lec25a_transpose",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec24d_rev_2D_row",
+      "request": "launch",
+      "mainClass": "lec24d_rev_2D_row",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec_24c_matrix_multi",
+      "request": "launch",
+      "mainClass": "lec_24c_matrix_multi",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec_24a_basics",
+      "request": "launch",
+      "mainClass": "lec_24a_basics",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "r_prefix_sum_3",
+      "request": "launch",
+      "mainClass": "ARRAY.r_prefix_sum_3",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "q_prefix_sum_2",
+      "request": "launch",
+      "mainClass": "ARRAY.q_prefix_sum_2",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "p_prefix_sum_1",
+      "request": "launch",
+      "mainClass": "ARRAY.p_prefix_sum_1",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "o_non_decreasing",
+      "request": "launch",
+      "mainClass": "ARRAY.o_non_decreasing",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "n_even_then_odd",
+      "request": "launch",
+      "mainClass": "ARRAY.n_even_then_odd",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "m_sort_zeroes_and_ones",
+      "request": "launch",
+      "mainClass": "ARRAY.m_sort_zeroes_and_ones",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "l_query_frequency",
+      "request": "launch",
+      "mainClass": "ARRAY.l_query_frequency",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "l_freqarray",
+      "request": "launch",
+      "mainClass": "ARRAY.l_freqarray",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "k_rorate_array_by_k",
+      "request": "launch",
+      "mainClass": "ARRAY.k_rorate_array_by_k",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "j_revanarr",
+      "request": "launch",
+      "mainClass": "ARRAY.j_revanarr",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "i_swapmo",
+      "request": "launch",
+      "mainClass": "ARRAY.i_swapmo",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "firstrepeatedvalue",
+      "request": "launch",
+      "mainClass": "ARRAY.firstrepeatedvalue",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "g_findsecmax",
+      "request": "launch",
+      "mainClass": "ARRAY.g_findsecmax",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "d_check_sorted",
+      "request": "launch",
+      "mainClass": "ARRAY.d_check_sorted",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "b_takinginput",
+      "request": "launch",
+      "mainClass": "ARRAY.b_takinginput",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "a_lec_18_basics",
+      "request": "launch",
+      "mainClass": "ARRAY.a_lec_18_basics",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "l_alzebra",
+      "request": "launch",
+      "mainClass": "l_alzebra",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "i_oops",
+      "request": "launch",
+      "mainClass": "i_oops",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "h_decitobin",
+      "request": "launch",
+      "mainClass": "h_decitobin",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "g_bintodeci",
+      "request": "launch",
+      "mainClass": "g_bintodeci",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "h_pattern121",
+      "request": "launch",
+      "mainClass": "h_pattern121",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "d_ultatriangular",
+      "request": "launch",
+      "mainClass": "d_ultatriangular",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "b_boxpattern",
+      "request": "launch",
+      "mainClass": "b_boxpattern",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "a_rectanglepattern",
+      "request": "launch",
+      "mainClass": "a_rectanglepattern",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "f_revnumber",
+      "request": "launch",
+      "mainClass": "f_revnumber",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "c_si",
+      "request": "launch",
+      "mainClass": "c_si",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "b_takinginput",
+      "request": "launch",
+      "mainClass": "b_takinginput",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "a_lec5",
+      "request": "launch",
+      "mainClass": "a_lec5",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec34b",
+      "request": "launch",
+      "mainClass": "RECURSION.lec34b",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec34a",
+      "request": "launch",
+      "mainClass": "RECURSION.lec34a",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec33b",
+      "request": "launch",
+      "mainClass": "RECURSION.lec33b",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec33a",
+      "request": "launch",
+      "mainClass": "RECURSION.lec33a",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec32b",
+      "request": "launch",
+      "mainClass": "RECURSION.lec32b",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec32a",
+      "request": "launch",
+      "mainClass": "RECURSION.lec32a",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec31",
+      "request": "launch",
+      "mainClass": "RECURSION.lec31",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec_24b_2D_matrix_add",
+      "request": "launch",
+      "mainClass": "lec_24b_2D_matrix_add",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec_24_basics",
+      "request": "launch",
+      "mainClass": "lec_24_basics",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "arr_2D_sum",
+      "request": "launch",
+      "mainClass": "arrays.ARRAY_2D.arr_2D_sum",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "basics",
+      "request": "launch",
+      "mainClass": "arrays.ARRAY_2D.basics",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "prefix_sum_2",
+      "request": "launch",
+      "mainClass": "arrays.prefix_sum_2",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "prefix_sum_1",
+      "request": "launch",
+      "mainClass": "arrays.prefix_sum_1",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "roratearraybyk",
+      "request": "launch",
+      "mainClass": "arrays.roratearraybyk",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "revanarr",
+      "request": "launch",
+      "mainClass": "arrays.revanarr",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "swapusingtemp",
+      "request": "launch",
+      "mainClass": "arrays.swapusingtemp",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "firstrepeatedvalue",
+      "request": "launch",
+      "mainClass": "arrays.firstrepeatedvalue",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "findsecmax",
+      "request": "launch",
+      "mainClass": "arrays.findsecmax",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "arraymanipulation",
+      "request": "launch",
+      "mainClass": "arrays.arraymanipulation",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "sumequalnumber",
+      "request": "launch",
+      "mainClass": "arrays.sumequalnumber",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "sorted_array",
+      "request": "launch",
+      "mainClass": "arrays.sorted_array",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "freqarray",
+      "request": "launch",
+      "mainClass": "arrays.freqarray",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "takinginput",
+      "request": "launch",
+      "mainClass": "arrays.takinginput",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "maxofarr",
+      "request": "launch",
+      "mainClass": "arrays.maxofarr",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "sum_arrayele",
+      "request": "launch",
+      "mainClass": "arrays.sum_arrayele",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "types_of_array",
+      "request": "launch",
+      "mainClass": "arrays.types_of_array",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "basics",
+      "request": "launch",
+      "mainClass": "arrays.basics",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "accessmodi",
+      "request": "launch",
+      "mainClass": "accessmodi",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "alzebra",
+      "request": "launch",
+      "mainClass": "alzebra",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "methods",
+      "request": "launch",
+      "mainClass": "methods",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "methods$Main",
+      "request": "launch",
+      "mainClass": "methods$Main",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "oops",
+      "request": "launch",
+      "mainClass": "oops",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "oopsStudent",
+      "request": "launch",
+      "mainClass": "oopsStudent",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "Student",
+      "request": "launch",
+      "mainClass": "Student",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "OOPs",
+      "request": "launch",
+      "mainClass": "OOPs",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "pattern121",
+      "request": "launch",
+      "mainClass": "pattern121",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "pattern12",
+      "request": "launch",
+      "mainClass": "pattern12",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "numberpattern",
+      "request": "launch",
+      "mainClass": "numberpattern",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "pyramid",
+      "request": "launch",
+      "mainClass": "pyramid",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "ultatriangular",
+      "request": "launch",
+      "mainClass": "ultatriangular",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "triangularpattern",
+      "request": "launch",
+      "mainClass": "triangularpattern",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "boxpattern",
+      "request": "launch",
+      "mainClass": "boxpattern",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "sumusingwhile",
+      "request": "launch",
+      "mainClass": "sumusingwhile",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "dowhileloop",
+      "request": "launch",
+      "mainClass": "dowhileloop",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "forloop",
+      "request": "launch",
+      "mainClass": "forloop",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "whileloop",
+      "request": "launch",
+      "mainClass": "whileloop",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "switchcaser",
+      "request": "launch",
+      "mainClass": "switchcaser",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "lec5",
+      "request": "launch",
+      "mainClass": "lec5",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "LL_1",
+      "request": "launch",
+      "mainClass": "linked_list.LL_1",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "bintodeci",
+      "request": "launch",
+      "mainClass": "bintodeci",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "decitobin",
+      "request": "launch",
+      "mainClass": "decitobin",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "nosystem",
+      "request": "launch",
+      "mainClass": "nosystem",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "rectanglepattern",
+      "request": "launch",
+      "mainClass": "rectanglepattern",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "revnumber",
+      "request": "launch",
+      "mainClass": "revnumber",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "countandsumdigits",
+      "request": "launch",
+      "mainClass": "countandsumdigits",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "si",
+      "request": "launch",
+      "mainClass": "si",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "sum",
+      "request": "launch",
+      "mainClass": "sum",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "type": "java",
+      "name": "takinginput",
+      "request": "launch",
+      "mainClass": "takinginput",
+      "projectName": "DSA with java_c6a068d"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/nirma/NirmalCoding/DSA with java",
+      "program": "c:/Users/nirma/NirmalCoding/DSA with java/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
